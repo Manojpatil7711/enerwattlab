@@ -2,5 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url><loc>https://enerwattlab.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/"/></url>
 <url><loc>https://enerwattlab.com/de/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/"/></url>
-<url><loc>https://enerwattlab.com/about/</loc></url><url><loc>https://enerwattlab.com/contact/</loc></url><url><loc>https://enerwattlab.com/privacy/</loc></url><url><loc>https://enerwattlab.com/terms/</loc></url>
+<url><loc>https://enerwattlab.com/tools/power-station-runtime/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/power-station-runtime/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/powerstation-laufzeit/"/></url>
+<url><loc>https://enerwattlab.com/de/tools/powerstation-laufzeit/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/power-station-runtime/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/powerstation-laufzeit/"/></url>
+<url><loc>https://enerwattlab.com/tools/solar-charging-time/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/solar-charging-time/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/solarpanel-ladezeit/"/></url>
+<url><loc>https://enerwattlab.com/de/tools/solarpanel-ladezeit/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/solar-charging-time/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/solarpanel-ladezeit/"/></url>
+<url><loc>https://enerwattlab.com/tools/cable-voltage-drop/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/cable-voltage-drop/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/kabelquerschnitt-spannungsabfall/"/></url>
+<url><loc>https://enerwattlab.com/de/tools/kabelquerschnitt-spannungsabfall/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/cable-voltage-drop/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/kabelquerschnitt-spannungsabfall/"/></url>
+<url><loc>https://enerwattlab.com/tools/inverter-battery-sizing/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/inverter-battery-sizing/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/wechselrichter-akku-groesse/"/></url>
+<url><loc>https://enerwattlab.com/de/tools/wechselrichter-akku-groesse/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/inverter-battery-sizing/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/wechselrichter-akku-groesse/"/></url>
+<url><loc>https://enerwattlab.com/tools/wh-ah-electricity-cost/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/wh-ah-electricity-cost/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/wh-ah-stromkosten/"/></url>
+<url><loc>https://enerwattlab.com/de/tools/wh-ah-stromkosten/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.com/tools/wh-ah-electricity-cost/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.com/de/tools/wh-ah-stromkosten/"/></url>
+<url><loc>https://enerwattlab.com/about/</loc></url>
+<url><loc>https://enerwattlab.com/contact/</loc></url>
+<url><loc>https://enerwattlab.com/privacy/</loc></url>
+<url><loc>https://enerwattlab.com/terms/</loc></url>
 </urlset>
