@@ -38,3 +38,6 @@ footer{padding-inline:max(30px,calc((100% - 1180px)/2));gap:24px}.footer-links{g
 
 /* Step-by-step calculator guidance */
 .usage-guide{margin:28px 0 34px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#10243a,#0c1b2e)}.usage-guide h2{font-size:22px;margin:0 0 15px}.usage-guide ol{margin:0;padding-left:22px;display:grid;gap:12px}.usage-guide li{padding-left:5px;color:var(--muted);font-size:13px;line-height:1.75}.usage-guide li strong{color:var(--text)}.light .usage-guide{background:#fff}.light .usage-guide li{color:#53667d}.light .usage-guide li strong{color:#102239}@media(max-width:560px){.usage-guide{padding:18px}.usage-guide h2{font-size:20px}}
+
+/* EnerWattLab identity: renewable green, solar yellow and deep navy */
+.brand-mark-img{display:block;width:42px;height:42px;object-fit:contain;flex:0 0 42px}.brand-green{color:#24b957}.brand .accent{background:none;color:#24b957;-webkit-text-fill-color:#24b957}.brand-name{color:#f2f6fc}.light .brand-name{color:#102239}
