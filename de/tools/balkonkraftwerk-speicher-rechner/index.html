@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balkonkraftwerk Speicher Rechner: Größe & Eigenverbrauch | EnerWattLab</title>
+<meta name="description" content="Berechnen Sie eine passende Speichergröße für Ihr Balkonkraftwerk. Vergleichen Sie PV-Leistung, Jahresverbrauch, nutzbare kWh und Strompreis mit transparenten Annahmen.">
+<link rel="canonical" href="https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-speicher-rechner/">
+<link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-speicher-rechner/">
+<link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/app.js"></script>
+<meta property="og:title" content="Balkonkraftwerk Speicher Rechner | EnerWattLab"><meta property="og:description" content="Speichergröße und Eigenverbrauch für Ihr Steckersolargerät überschlägig planen.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Balkonkraftwerk Speicher Rechner","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Überschlägige Planung der nutzbaren Speichergröße für ein Balkonkraftwerk mit transparenten Annahmen."}</script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="/de/"><img class="brand-mark-img" src="/assets/enerwattlab-mark.svg" alt="EnerWattLab" width="42" height="42"><span class="brand-name">EnerWatt<span class="accent">Lab</span><small>SMART ENERGY. CLEAR ANSWERS.</small></span></a><nav><a href="/de/#rechner">Alle Rechner</a><a href="/de/" lang="de">Deutsch</a><a href="/">English</a></nav></header>
+<main class="section">
+<div class="eyebrow">SOLAR · SPEICHER · DEUTSCHLAND</div>
+<h1>Balkonkraftwerk Speicher Rechner</h1>
+<p>Wie groß sollte der Akku für Ihr Steckersolargerät sein? Vergleichen Sie PV-Leistung, Haushaltsverbrauch und nutzbare Speicherkapazität. Der Rechner liefert eine erste Orientierung – keine Ertragsprognose für Ihren Standort.</p>
+<section class="tool-card" style="max-width:760px">
+<h2>Ihre Anlagendaten</h2>
+<form id="storage-form">
+<label for="pv">PV-Modulleistung (kWp)</label><input id="pv" type="number" min="0.1" max="10" step="0.1" value="0.8" required>
+<label for="usage">Jahresstromverbrauch (kWh)</label><input id="usage" type="number" min="100" max="30000" step="100" value="2500" required>
+<label for="yield">Angenommener PV-Jahresertrag (kWh je kWp)</label><input id="yield" type="number" min="400" max="1400" step="25" value="900" required>
+<label for="direct">Direkter Eigenverbrauch ohne Speicher (%)</label><input id="direct" type="number" min="5" max="90" step="5" value="35" required>
+<label for="battery">Nutzbare Speicherkapazität (kWh)</label><input id="battery" type="number" min="0" max="10" step="0.1" value="1.2" required>
+<label for="price">Strompreis (€/kWh)</label><input id="price" type="number" min="0.05" max="2" step="0.01" value="0.35" required>
+<button class="btn primary" type="submit">Speichergröße berechnen →</button>
+</form>
+<div id="result" class="notice" aria-live="polite" hidden></div>
+</section>
+<section class="section">
+<h2>Wie wird die Speichergröße geschätzt?</h2>
+<p>Als grobe Obergrenze für die nutzbare Speicherkapazität verwendet dieser Rechner zwei Orientierungswerte aus den Empfehlungen der HTW Berlin: höchstens etwa 1,5 kWh je kWp PV-Leistung und höchstens etwa 1,5 kWh je 1.000 kWh Jahresverbrauch. Der kleinere Wert begrenzt die angezeigte Orientierung.</p>
+<p>Die geschätzte jährliche Solarproduktion ergibt sich aus PV-Leistung × Ihrem eingegebenen spezifischen Jahresertrag. Der zusätzliche Speicherbeitrag wird bewusst vereinfacht aus dem Solarüberschuss, der Speichergröße und einem pauschalen Wirkungsgrad von 90 % abgeleitet. Tatsächliche Werte hängen unter anderem von Standort, Ausrichtung, Verschattung, Tagesprofil, Wechselrichter, Temperatur und Regelung ab.</p>
+<h2>Wichtige Hinweise für Balkonkraftwerke</h2>
+<p>In Deutschland sind bei Steckersolargeräten bis zu 2.000 W Modulleistung und höchstens 800 VA Wechselrichter-Ausgangsleistung im vereinfachten Rahmen vorgesehen. Die konkrete Installation muss zu den geltenden Regeln, Produktangaben und Anschlussbedingungen passen. Prüfen Sie vor dem Kauf die aktuellen Informationen des Bundeswirtschaftsministeriums und lassen Sie elektrische Arbeiten bei Bedarf von einer Elektrofachkraft ausführen.</p>
+<h2>Häufige Fragen</h2>
+<h3>Ist ein größerer Akku immer besser?</h3><p>Nein. Ein überdimensionierter Speicher wird möglicherweise selten vollständig geladen und kann unnötige Kosten verursachen. Entscheidend sind tatsächlicher Überschuss am Tag und Verbrauch am Abend und in der Nacht.</p>
+<h3>Berechnet das Tool die Amortisationszeit?</h3><p>Nein. Anschaffungspreis, Alterung, Ladezyklen, saisonale Erzeugung und individuelle Lastprofile sind hier nicht vollständig modelliert. Verwenden Sie das Ergebnis nicht als Wirtschaftlichkeitsgarantie.</p>
+<h3>Ist das Ergebnis eine sichere Elektroplanung?</h3><p>Nein. Es ist nur eine überschlägige Energierechnung und ersetzt keine Prüfung von Leitungen, Schutzmaßnahmen, Wechselrichter oder Netzanschluss.</p>
+<h2>Weiterrechnen</h2>
+<p><a href="/de/tools/solarpanel-ladezeit/">Solar-Ladezeit-Rechner</a> · <a href="/de/tools/powerstation-laufzeit/">Powerstation-Laufzeit-Rechner</a> · <a href="/de/tools/wechselrichter-akku-groesse/">Wechselrichter- und Akku-Rechner</a></p>
+<h2>Quellen</h2>
+<ul><li><a href="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/FAQ/Solarpaket/faq-solarpaket.html?cms_artId=742078">Bundeswirtschaftsministerium: FAQ zum Solarpaket I</a></li><li><a href="https://solar.htw-berlin.de/wp-content/uploads/ORTH-2022-Empfehlungen-zur-Auslegung-von-Solarstromspeichern.pdf">HTW Berlin: Empfehlungen zur Auslegung von Solarstromspeichern</a></li><li><a href="https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/lohnen-sich-batteriespeicher-fuer-photovoltaikanlagen-24589">Verbraucherzentrale: Lohnen sich Batteriespeicher?</a></li></ul>
+<p><small>Stand der Quellenprüfung: Dezember 2026. EnerWattLab ist kein Energieversorger und bietet keine Elektroplanung. Alle Ergebnisse sind Näherungswerte.</small></p>
+</section>
+</main>
+<footer><a href="/de/">EnerWattLab</a> · <a href="/de/impressum/">Impressum</a> · <a href="/de/datenschutz/">Datenschutz</a></footer>
+<script>
+(function(){
+const form=document.getElementById('storage-form'),out=document.getElementById('result');
+form.addEventListener('submit',function(e){
+e.preventDefault();
+const pv=Number(document.getElementById('pv').value),use=Number(document.getElementById('usage').value),yieldRate=Number(document.getElementById('yield').value),directPct=Number(document.getElementById('direct').value)/100,battery=Number(document.getElementById('battery').value),price=Number(document.getElementById('price').value);
+if(![pv,use,yieldRate,directPct,battery,price].every(Number.isFinite)||pv<=0||use<=0||yieldRate<=0||directPct<0.05||directPct>0.9||battery<0||price<=0){out.hidden=false;out.textContent='Bitte prüfen Sie alle Eingaben.';return;}
+const generation=pv*yieldRate,direct=Math.min(generation*directPct,use),surplus=Math.max(0,generation-direct),nightLoad=use/365*0.6,reference=Math.min(pv*1.5,use/1000*1.5),dailySurplus=surplus/365,extraPerDay=Math.min(dailySurplus*0.9,battery*0.9,nightLoad),extraYear=Math.min(extraPerDay*250,surplus*0.9,Math.max(0,use-direct)),extraSavings=extraYear*price;
+const fmt=n=>new Intl.NumberFormat('de-DE',{maximumFractionDigits:2}).format(n);
+out.hidden=false;
+out.innerHTML='<h3>Ihre erste Einschätzung</h3><p><strong>Empfohlene nutzbare Speicher-Obergrenze nach Faustformel: '+fmt(reference)+' kWh</strong></p><p>Ihr eingegebener Speicher: '+fmt(battery)+' kWh – '+(battery>reference?'liegt über':'liegt innerhalb')+' dieser Orientierungsgröße.</p><p>Geschätzter PV-Jahresertrag: '+fmt(generation)+' kWh. Davon direkter Eigenverbrauch (Ihre Annahme): '+fmt(direct)+' kWh.</p><p>Vereinfachter zusätzlicher Netzbezug, der durch den Speicher vermieden werden könnte: bis zu etwa '+fmt(extraYear)+' kWh/Jahr. Rechnerischer Wert bei Ihrem Strompreis: bis zu '+fmt(extraSavings)+' €/Jahr.</p><p><small>Modellannahme: 90 % Speicherwirkungsgrad, höchstens 60 % des durchschnittlichen Tagesverbrauchs als Abend-/Nachtbedarf und maximal 250 nutzbare Speichertage. Keine Standort- oder Stunden-Simulation. Der Euro-Wert ist eine theoretische Obergrenze, keine garantierte Ersparnis.</small></p>';
+});
+})();
+</script>
+</body></html>
