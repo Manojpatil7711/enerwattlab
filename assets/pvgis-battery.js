@@ -89,6 +89,8 @@
       '<div class="pvgis-kpi"><span>PV-Ertrag im Jahresmittel</span><strong>' + fmt(pvYear) + ' kWh</strong><small>Durchschnitt 2014–2025</small></div>' +
       '<div class="pvgis-kpi"><span>PV-Energie genutzt</span><strong>' + fmt(keptYear) + ' kWh</strong><small>Direkt genutzt oder gespeichert</small></div>' +
       '<div class="pvgis-kpi"><span>PV-Überschuss</span><strong>' + fmt(surplusYear) + ' kWh</strong><small>Jahresmittel nach Batteriebilanz</small></div>' +
+      '<div class="pvgis-kpi"><span>Nutzbare Batteriekapazität</span><strong>' + fmt(usableCapacity) + ' kWh</strong><small>Nach eingestellter Entladegrenze</small></div>' +
+      '<div class="pvgis-kpi"><span>Speicher-Orientierungswert</span><strong>' + fmt(recommendedBattery) + ' kWh</strong><small>HTW-Faustformel, keine Dimensionierung</small></div>' +
       '<div class="pvgis-kpi"><span>Ungedeckter Bedarf</span><strong>' + fmt(deficitYear) + ' kWh</strong><small>PV-/Batteriebedarf, der nicht gedeckt wurde</small></div>' +
       '<div class="pvgis-kpi"><span>Zusätzlicher Eigenverbrauch</span><strong>' + fmt(extraSelfUse) + ' kWh</strong><small>Gegenüber Ihrer Annahme ohne Speicher</small></div>' +
       '<div class="pvgis-kpi"><span>Geschätzte Ersparnis / Jahr</span><strong>' + fmt(annualSavings) + ' €</strong><small>Bei Ihrem eingegebenen Strompreis</small></div>' +
@@ -126,10 +128,9 @@
     const root = data.outputs || data;
     const soc = root.state_of_charge_wh || data.state_of_charge_wh || [];
     const produced = root.power || data.power || [];
-    const consumption = root.consumption_wh || data.consumption_wh || [];
     const timestamps = root.timestamps || data.timestamps || [];
     if (!Array.isArray(soc) || !soc.length) throw new Error("PVGIS hat keine stündlichen Batteriewerte zurückgegeben.");
-    const capacityWh = v.battery * 1000;
+    const capacityWh = v.battery * 1000 * (1 - v.cutoff / 100);
     const points = soc.map((value, index) => {
       const x = 42 + (index / Math.max(1, soc.length - 1)) * 538;
       const percent = Math.max(0, Math.min(100, Number(value || 0) / capacityWh * 100));
@@ -137,7 +138,7 @@
       return x.toFixed(1) + "," + y.toFixed(1);
     }).join(" ");
     $("soc-line").setAttribute("points", points);
-    $("hourly-caption").textContent = "Historischer Referenztag " + v.date + " (Berliner Ortszeit) · Ladezustand relativ zur eingegebenen Batteriekapazität.";
+    $("hourly-caption").textContent = "Historischer Referenztag " + v.date + " (Berliner Ortszeit) · Ladezustand relativ zur nutzbaren Kapazität nach Entladegrenze.";
     $("hourly-source").textContent = "PVGIS · " + soc.length + " Stunden";
     const body = $("hourly-body");
     body.textContent = "";
@@ -152,7 +153,6 @@
       const values = [
         time || String(index).padStart(2, "0") + ":00",
         fmt(produced[index] || 0, 0) + " W",
-        fmt(consumption[index] || 0, 0) + " Wh",
         fmt(Number(value || 0) / capacityWh * 100) + " %"
       ];
       values.forEach(valueText => {
