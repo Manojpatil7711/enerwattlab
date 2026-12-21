@@ -2,63 +2,66 @@
 <html lang="de">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Balkonkraftwerk Speicher-Rechner | EnerWattLab</title>
-<meta name="description" content="Schätzen Sie die passende Speichergröße für Ihr Balkonkraftwerk anhand von PV-Leistung, Verbrauch, nutzbarer Kapazität und Strompreis.">
+<title>Balkonkraftwerk Speicher-Rechner mit PVGIS | EnerWattLab</title>
+<meta name="description" content="PVGIS-Ertragsdaten 2014–2025, stündlicher Akkuverlauf, Monatsbilanz und einfache Amortisationsschätzung für Ihr Balkonkraftwerk.">
 <link rel="canonical" href="https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-speicher-rechner/">
 <link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-speicher-rechner/">
 <link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/app.js"></script>
-<meta property="og:title" content="Balkonkraftwerk Speicher Rechner | EnerWattLab"><meta property="og:description" content="Speichergröße und Eigenverbrauch für Ihr Steckersolargerät überschlägig planen.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Balkonkraftwerk Speicher Rechner","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Überschlägige Planung der nutzbaren Speichergröße für ein Balkonkraftwerk mit transparenten Annahmen."}</script>
+<meta property="og:title" content="Balkonkraftwerk Speicher Rechner | EnerWattLab"><meta property="og:description" content="PVGIS-Simulation mit stündlichem Akkuverlauf, Monatsbilanz und transparenter Wirtschaftlichkeit.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Balkonkraftwerk Speicher Rechner","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"PVGIS-basierte historische Ertrags- und Batteriesimulation mit stündlichem Ladeverlauf, Monatsbilanz und einfacher Amortisationsschätzung."}</script>
 </head>
 <body>
 <header class="site-header"><a class="brand" href="/de/"><img class="brand-mark-img" src="/assets/enerwattlab-mark.svg" alt="EnerWattLab" width="42" height="42"><span class="brand-name">EnerWatt<span class="accent">Lab</span><small>SMART ENERGY. CLEAR ANSWERS.</small></span></a><nav><a href="/de/#rechner">Alle Rechner</a><a href="/de/" lang="de">Deutsch</a><a href="/">English</a></nav></header>
 <main class="section">
 <div class="eyebrow">SOLAR · SPEICHER · DEUTSCHLAND</div>
 <h1>Balkonkraftwerk Speicher Rechner</h1>
-<p>Wie groß sollte der Akku für Ihr Steckersolargerät sein? Vergleichen Sie PV-Leistung, Haushaltsverbrauch und nutzbare Speicherkapazität. Der Rechner liefert eine erste Orientierung – keine Ertragsprognose für Ihren Standort.</p>
+<p>Wie groß sollte der Akku für Ihr Steckersolargerät sein? Simulieren Sie mit PVGIS historische Solarerträge, die stündliche Batterieladung, Monatsbilanzen und eine einfache Amortisationsschätzung für Ihren Standort.</p>
 <section class="tool-card" style="max-width:760px">
 <h2>Ihre Anlagendaten</h2>
-<form id="storage-form">
-<label for="pv">PV-Modulleistung (kWp)</label><input id="pv" type="number" min="0.1" max="10" step="0.1" value="0.8" required>
-<label for="usage">Jahresstromverbrauch (kWh)</label><input id="usage" type="number" min="100" max="30000" step="100" value="2500" required>
-<label for="yield">Angenommener PV-Jahresertrag (kWh je kWp)</label><input id="yield" type="number" min="400" max="1400" step="25" value="900" required>
-<label for="direct">Direkter Eigenverbrauch ohne Speicher (%)</label><input id="direct" type="number" min="5" max="90" step="5" value="35" required>
-<label for="battery">Nutzbare Speicherkapazität (kWh)</label><input id="battery" type="number" min="0" max="10" step="0.1" value="1.2" required>
-<label for="price">Strompreis (€/kWh)</label><input id="price" type="number" min="0.05" max="2" step="0.01" value="0.35" required>
-<button class="btn primary" type="submit">Speichergröße berechnen →</button>
+<form id="storage-form" class="pvgis-form">
+<div class="calc-grid">
+<div class="field"><label for="pv">PV-Modulleistung (kWp)</label><input id="pv" type="number" min="0.1" max="2" step="0.1" value="0.8" required></div>
+<div class="field"><label for="usage">Jahresstromverbrauch (kWh)</label><input id="usage" type="number" min="100" max="30000" step="100" value="2500" required></div>
+<div class="field"><label for="lat">Breitengrad (°)</label><input id="lat" type="number" min="47" max="55.5" step="0.0001" value="52.5200" required></div>
+<div class="field"><label for="lon">Längengrad (°)</label><input id="lon" type="number" min="5.5" max="15.5" step="0.0001" value="13.4050" required></div>
+<div class="field"><label for="orientation">Ausrichtung (°; Süd = 180)</label><input id="orientation" type="number" min="0" max="360" step="1" value="180" required></div>
+<div class="field"><label for="tilt">Neigung (°; senkrecht = 90)</label><input id="tilt" type="number" min="0" max="180" step="1" value="30" required></div>
+<div class="field"><label for="battery">Batterie-Nennkapazität (kWh)</label><input id="battery" type="number" min="0.1" max="10" step="0.1" value="1.2" required></div>
+<div class="field"><label for="cutoff">Entladegrenze / Reserve (%)</label><input id="cutoff" type="number" min="0" max="90" step="1" value="10" required></div>
+<div class="field"><label for="direct">Direkter Eigenverbrauch ohne Speicher (%)</label><input id="direct" type="number" min="5" max="90" step="5" value="35" required></div>
+<div class="field"><label for="price">Strompreis (€/kWh)</label><input id="price" type="number" min="0.05" max="2" step="0.01" value="0.35" required></div>
+<div class="field"><label for="cost">Speicher-Gesamtkosten inkl. Installation (€)</label><input id="cost" type="number" min="0" max="30000" step="50" value="900" required></div>
+<div class="field"><label for="sample-date">Historischer Stundentag</label><input id="sample-date" type="date" min="2014-01-01" max="2025-12-31" value="2025-06-21" required></div>
+</div>
+<p class="pvgis-help">Beispielkoordinaten: Berlin. Ändern Sie Breitengrad und Längengrad auf Ihren Standort. Die stündliche Kurve zeigt einen historischen Referenztag; die Jahres- und Monatsbilanz nutzt PVGIS-Daten 2014–2025.</p>
+<button class="btn primary" type="submit">PVGIS-Simulation starten →</button>
 </form>
-<div id="result" class="notice" aria-live="polite" hidden></div>
+<div id="api-status" class="pvgis-status" role="status" aria-live="polite" hidden></div>
+<div id="result" class="pvgis-results" hidden>
+<div id="kpis" class="pvgis-kpis"></div>
+<div class="pvgis-panel"><h3>Monatliche Speicherbilanz</h3><div class="pvgis-table-wrap"><table class="pvgis-table"><thead><tr><th>Monat</th><th>PV-Ertrag / Tag</th><th>Genutzte PV / Tag</th><th>Überschuss / Tag</th><th>Akku leer / Tage (%)</th></tr></thead><tbody id="monthly-body"></tbody></table></div></div>
+<div class="pvgis-panel"><h3>Stündlicher Batterieverlauf</h3><p id="hourly-caption" class="pvgis-note"></p><svg id="soc-chart" class="pvgis-chart" viewBox="0 0 600 190" role="img" aria-label="Stündlicher Ladezustand der Batterie in Prozent"><line x1="42" y1="20" x2="42" y2="150" stroke="currentColor" opacity=".3"/><line x1="42" y1="150" x2="580" y2="150" stroke="currentColor" opacity=".3"/><polyline id="soc-line" fill="none" stroke="#6de2ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points=""/></svg><div class="pvgis-legend"><span>— Ladezustand (%)</span><span id="hourly-source"></span></div><div class="pvgis-table-wrap"><table class="pvgis-table"><thead><tr><th>Uhrzeit</th><th>PV-Leistung (W)</th><th>Akku-Stand (%)</th></tr></thead><tbody id="hourly-body"></tbody></table></div></div>
+<p class="pvgis-note">PVGIS-Modell: historischer Datensatz 2014–2025, einfache Wh-Batteriebilanz und standardisiertes Tageslastprofil. Keine Prognose für das kommende Jahr. Ein Tag kann als voll und zugleich als leer zählen, wenn der Akku tagsüber voll und später wieder leer wird. Temperatur, Alterung, Wechselrichter-Leerlauf, individuelle Lastspitzen, Verschattung und Einspeisevergütung sind nicht vollständig modelliert.</p>
+</div>
+<div id="fallback" class="notice pvgis-fallback" aria-live="polite" hidden></div>
 </section>
 <section class="section">
 <h2>Wie wird die Speichergröße geschätzt?</h2>
-<p>Als grobe Obergrenze für die nutzbare Speicherkapazität verwendet dieser Rechner zwei Orientierungswerte aus den Empfehlungen der HTW Berlin: höchstens etwa 1,5 kWh je kWp PV-Leistung und höchstens etwa 1,5 kWh je 1.000 kWh Jahresverbrauch. Der kleinere Wert begrenzt die angezeigte Orientierung.</p>
-<p>Die geschätzte jährliche Solarproduktion ergibt sich aus PV-Leistung × Ihrem eingegebenen spezifischen Jahresertrag. Der zusätzliche Speicherbeitrag wird bewusst vereinfacht aus dem Solarüberschuss, der Speichergröße und einem pauschalen Wirkungsgrad von 90 % abgeleitet. Tatsächliche Werte hängen unter anderem von Standort, Ausrichtung, Verschattung, Tagesprofil, Wechselrichter, Temperatur und Regelung ab.</p>
+<p>Die Simulation nutzt den PVGIS-Datensatz der Europäischen Kommission für 2014–2025. Die Jahreswerte werden als Zwölfjahres-Durchschnitt ausgewiesen; die Monatswerte zeigen die mittlere tägliche Bilanz je Kalendermonat. Für den stündlichen Verlauf wählen Sie einen historischen Referenztag.</p><p>Als zusätzliche Faustformel für die Speichergröße dienen die Orientierungswerte der HTW Berlin: höchstens etwa 1,5 kWh je kWp PV-Leistung und höchstens etwa 1,5 kWh je 1.000 kWh Jahresverbrauch. Das ist eine Orientierung, keine technische Dimensionierung.</p>
+<p>PVGIS berechnet die stündliche Solarproduktion anhand von Standortkoordinaten, Modulleistung, Ausrichtung und Neigung. Die Batterie-Simulation vergleicht die PV-Erzeugung mit einem standardisierten Tagesverbrauchsprofil. Die Amortisationszahl ist eine einfache Differenzschätzung gegenüber Ihrem eingegebenen direkten Eigenverbrauch ohne Speicher; sie ist keine Wirtschaftlichkeitsgarantie.</p>
 <h2>Wichtige Hinweise für Balkonkraftwerke</h2>
 <p>In Deutschland sind bei Steckersolargeräten bis zu 2.000 W Modulleistung und höchstens 800 VA Wechselrichter-Ausgangsleistung im vereinfachten Rahmen vorgesehen. Die konkrete Installation muss zu den geltenden Regeln, Produktangaben und Anschlussbedingungen passen. Prüfen Sie vor dem Kauf die aktuellen Informationen des Bundeswirtschaftsministeriums und lassen Sie elektrische Arbeiten bei Bedarf von einer Elektrofachkraft ausführen.</p>
 <h2>Häufige Fragen</h2>
 <h3>Ist ein größerer Akku immer besser?</h3><p>Nein. Ein überdimensionierter Speicher wird möglicherweise selten vollständig geladen und kann unnötige Kosten verursachen. Entscheidend sind tatsächlicher Überschuss am Tag und Verbrauch am Abend und in der Nacht.</p>
-<h3>Berechnet das Tool die Amortisationszeit?</h3><p>Nein. Anschaffungspreis, Alterung, Ladezyklen, saisonale Erzeugung und individuelle Lastprofile sind hier nicht vollständig modelliert. Verwenden Sie das Ergebnis nicht als Wirtschaftlichkeitsgarantie.</p>
+<h3>Berechnet das Tool eine Amortisationszeit?</h3><p>Es zeigt eine einfache Amortisationsschätzung aus zusätzlicher selbst genutzter PV-Energie, Strompreis und eingegebenen Speicherkosten. Alterung, Finanzierung, Wartung, Einspeisevergütung, Steuern und individuelle Lastprofile sind nicht vollständig modelliert.</p>
 <h3>Ist das Ergebnis eine sichere Elektroplanung?</h3><p>Nein. Es ist nur eine überschlägige Energierechnung und ersetzt keine Prüfung von Leitungen, Schutzmaßnahmen, Wechselrichter oder Netzanschluss.</p>
 <h2>Weiterrechnen</h2>
 <p><a href="/de/tools/solarpanel-ladezeit/">Solar-Ladezeit-Rechner</a> · <a href="/de/tools/powerstation-laufzeit/">Powerstation-Laufzeit-Rechner</a> · <a href="/de/tools/wechselrichter-akku-groesse/">Wechselrichter- und Akku-Rechner</a></p>
-<h2>Quellen</h2>
+<h2>PVGIS-Daten und Quellen</h2><p>Die Standort- und Batteriesimulation wird über die PVGIS-v6-API der Gemeinsamen Forschungsstelle (JRC) der Europäischen Kommission berechnet. Die stündliche API liefert Ladezustand, PV-Erzeugung und Verbrauch; die Energieübersicht liefert Jahres- und Monatsbilanzen.</p><ul><li><a href="https://photovoltaic-geographic-information-system.ec.europa.eu/api/v6/docs">Offizielle PVGIS-v6-API-Dokumentation</a></li><li><a href="https://pvgis.pages.code.europa.eu/pvgis/cli/power/photovoltaic-battery/">PVGIS: Batteriebilanz und stündliche Simulation</a></li></ul><h2>Weitere Quellen</h2>
 <ul><li><a href="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/FAQ/Solarpaket/faq-solarpaket.html?cms_artId=742078">Bundeswirtschaftsministerium: FAQ zum Solarpaket I</a></li><li><a href="https://solar.htw-berlin.de/wp-content/uploads/ORTH-2022-Empfehlungen-zur-Auslegung-von-Solarstromspeichern.pdf">HTW Berlin: Empfehlungen zur Auslegung von Solarstromspeichern</a></li><li><a href="https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/lohnen-sich-batteriespeicher-fuer-photovoltaikanlagen-24589">Verbraucherzentrale: Lohnen sich Batteriespeicher?</a></li></ul>
 <p><small>Stand der Quellenprüfung: Dezember 2026. EnerWattLab ist kein Energieversorger und bietet keine Elektroplanung. Alle Ergebnisse sind Näherungswerte.</small></p>
 </section>
 </main>
 <footer><a href="/de/">EnerWattLab</a> · <a href="/de/impressum/">Impressum</a> · <a href="/de/datenschutz/">Datenschutz</a></footer>
-<script>
-(function(){
-const form=document.getElementById('storage-form'),out=document.getElementById('result');
-form.addEventListener('submit',function(e){
-e.preventDefault();
-const pv=Number(document.getElementById('pv').value),use=Number(document.getElementById('usage').value),yieldRate=Number(document.getElementById('yield').value),directPct=Number(document.getElementById('direct').value)/100,battery=Number(document.getElementById('battery').value),price=Number(document.getElementById('price').value);
-if(![pv,use,yieldRate,directPct,battery,price].every(Number.isFinite)||pv<=0||use<=0||yieldRate<=0||directPct<0.05||directPct>0.9||battery<0||price<=0){out.hidden=false;out.textContent='Bitte prüfen Sie alle Eingaben.';return;}
-const generation=pv*yieldRate,direct=Math.min(generation*directPct,use),surplus=Math.max(0,generation-direct),nightLoad=use/365*0.6,reference=Math.min(pv*1.5,use/1000*1.5),dailySurplus=surplus/365,extraPerDay=Math.min(dailySurplus*0.9,battery*0.9,nightLoad),extraYear=Math.min(extraPerDay*250,surplus*0.9,Math.max(0,use-direct)),extraSavings=extraYear*price;
-const fmt=n=>new Intl.NumberFormat('de-DE',{maximumFractionDigits:2}).format(n);
-out.hidden=false;
-out.innerHTML='<h3>Ihre erste Einschätzung</h3><p><strong>Empfohlene nutzbare Speicher-Obergrenze nach Faustformel: '+fmt(reference)+' kWh</strong></p><p>Ihr eingegebener Speicher: '+fmt(battery)+' kWh – '+(battery>reference?'liegt über':'liegt innerhalb')+' dieser Orientierungsgröße.</p><p>Geschätzter PV-Jahresertrag: '+fmt(generation)+' kWh. Davon direkter Eigenverbrauch (Ihre Annahme): '+fmt(direct)+' kWh.</p><p>Vereinfachter zusätzlicher Netzbezug, der durch den Speicher vermieden werden könnte: bis zu etwa '+fmt(extraYear)+' kWh/Jahr. Rechnerischer Wert bei Ihrem Strompreis: bis zu '+fmt(extraSavings)+' €/Jahr.</p><p><small>Modellannahme: 90 % Speicherwirkungsgrad, höchstens 60 % des durchschnittlichen Tagesverbrauchs als Abend-/Nachtbedarf und maximal 250 nutzbare Speichertage. Keine Standort- oder Stunden-Simulation. Der Euro-Wert ist eine theoretische Obergrenze, keine garantierte Ersparnis.</small></p>';
-});
-})();
-</script>
+<script defer src="/assets/pvgis-battery.js"></script>
 </body></html>
