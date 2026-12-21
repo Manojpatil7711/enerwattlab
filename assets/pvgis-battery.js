@@ -144,11 +144,7 @@
     body.textContent = "";
     soc.forEach((value, index) => {
       const stamp = String(timestamps[index] || "");
-      const utcStamp = stamp.length >= 19 ? stamp.slice(0, 19).replace(" ", "T") + "Z" : "";
-      const parsedStamp = utcStamp ? new Date(utcStamp) : null;
-      const time = parsedStamp && !Number.isNaN(parsedStamp.getTime())
-        ? new Intl.DateTimeFormat("de-DE", { timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(parsedStamp)
-        : (stamp.length >= 16 ? stamp.slice(11, 16) : stamp);
+      const time = stamp.length >= 16 ? stamp.slice(11, 16) : stamp;
       const tr = document.createElement("tr");
       const values = [
         time || String(index).padStart(2, "0") + ":00",

@@ -53,7 +53,7 @@ export async function onRequestGet(context) {
   params.set("battery_cutoff", String(cutoff));
   params.set("consumption", String(Math.round(annualUsage * 1000 / 365.25)));
   params.set("consumption_alignment", "timezone");
-  params.set("timezone", "UTC");
+  params.set("timezone", mode === "hourly" ? "Europe/Berlin" : "UTC");
   params.set("frequency", "Hourly");
 
   if (mode === "summary") {
@@ -65,13 +65,8 @@ export async function onRequestGet(context) {
     if (!/^20(?:1[4-9]|2[0-5])-\d{2}-\d{2}$/.test(date) || Number.isNaN(parsedDate.getTime()) || parsedDate.toISOString().slice(0, 10) !== date) {
       return json({ error: "Choose an hourly reference date between 2014 and 2025." }, 400);
     }
-    const utcNoon = new Date(date + "T12:00:00Z");
-    const berlinHour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Berlin", hour: "2-digit", hourCycle: "h23" }).format(utcNoon));
-    const offsetHours = berlinHour - 12;
-    const startUtc = new Date(Date.parse(date + "T00:00:00Z") - offsetHours * 3600000);
-    const endUtc = new Date(Date.parse(date + "T23:59:59Z") - offsetHours * 3600000);
-    params.set("start_time", startUtc.toISOString().slice(0, 19));
-    params.set("end_time", endUtc.toISOString().slice(0, 19));
+    params.set("start_time", date + "T00:00:00");
+    params.set("end_time", date + "T23:59:59");
     params.set("verbose", "1");
   }
 
