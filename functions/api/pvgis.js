@@ -89,6 +89,7 @@ export async function onRequestGet(context) {
     const cached = await cache.match(cacheKey);
     if (cached) {
       const response = new Response(cached.body, cached);
+      response.headers.set("Cache-Control", "no-store");
       response.headers.set("X-PVGIS-Cache", "HIT");
       return response;
     }
@@ -122,17 +123,20 @@ export async function onRequestGet(context) {
       return json({ error: "PVGIS returned an unexpected response format." }, 502);
     }
 
-    const response = json(data, 200, {
-      "Cache-Control": "public, max-age=0, s-maxage=43200, stale-while-revalidate=86400",
-      "X-PVGIS-Cache": "MISS",
+    const cacheResponse = json(data, 200, {
+      "Cache-Control": "public, max-age=43200",
       "X-PVGIS-Source": "European Commission JRC PVGIS v6"
     });
     try {
-      const cacheWrite = cache.put(cacheKey, response.clone());
+      const cacheWrite = cache.put(cacheKey, cacheResponse.clone());
       if (typeof context.waitUntil === "function") context.waitUntil(cacheWrite);
       else await cacheWrite;
     } catch (_) {}
-    return response;
+    return json(data, 200, {
+      "Cache-Control": "no-store",
+      "X-PVGIS-Cache": "MISS",
+      "X-PVGIS-Source": "European Commission JRC PVGIS v6"
+    });
   } catch (_) {
     return json(
       { error: "PVGIS is temporarily unreachable. The simplified fallback estimate is still available." },

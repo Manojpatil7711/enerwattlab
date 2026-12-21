@@ -6,6 +6,11 @@
   const result = $("result");
   const fallback = $("fallback");
   const fmt = (value, digits = 1) => new Intl.NumberFormat("de-DE", { maximumFractionDigits: digits }).format(Number(value) || 0);
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, character => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[character]));
+  }
   const months = ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 
   function valueToKwh(model) {
@@ -164,8 +169,9 @@
     const extraYear = Math.min(extraPerDay * 250, surplus * 0.9, Math.max(0, v.usage - direct));
     const savings = extraYear * v.price;
     fallback.hidden = false;
-    fallback.innerHTML = '<strong>Vereinfachte Ersatzrechnung – keine PVGIS-Simulation</strong><p>' + message + '</p><p>Bei einem pauschalen Ersatzwert von 900 kWh/kWp/Jahr ergibt sich ein PV-Ertrag von etwa ' + fmt(generation) + ' kWh/Jahr. Der zusätzliche Speicherbeitrag wird grob auf ' + fmt(extraYear) + ' kWh/Jahr bzw. ' + fmt(savings) + ' €/Jahr geschätzt.</p><p>Die Ersatzrechnung enthält keine Standort-, Monats- oder Stunden-Simulation. Bitte versuchen Sie die PVGIS-Abfrage später erneut.</p>';
+    fallback.innerHTML = '<strong>Vereinfachte Ersatzrechnung – keine PVGIS-Simulation</strong><p>' + escapeHtml(message) + '</p><p>Bei einem pauschalen Ersatzwert von 900 kWh/kWp/Jahr ergibt sich ein PV-Ertrag von etwa ' + fmt(generation) + ' kWh/Jahr. Der zusätzliche Speicherbeitrag wird grob auf ' + fmt(extraYear) + ' kWh/Jahr bzw. ' + fmt(savings) + ' €/Jahr geschätzt.</p><p>Die Ersatzrechnung enthält keine Standort-, Monats- oder Stunden-Simulation. Bitte versuchen Sie die PVGIS-Abfrage später erneut.</p>';
   }
+  const submitButton = form.querySelector('button[type="submit"]');
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const v = getInputs();
@@ -173,6 +179,7 @@
       showStatus("Bitte prüfen Sie alle Eingaben. Der Standort muss innerhalb Deutschlands liegen; PV-Leistung: 0,1–2 kWp.", "error");
       return;
     }
+    submitButton.disabled = true;
     result.hidden = true;
     fallback.hidden = true;
     showStatus("PVGIS-Daten werden abgefragt. Die erste Berechnung kann einige Sekunden dauern …");
@@ -183,6 +190,7 @@
     if (summaryResult.status !== "fulfilled") {
       renderFallback(v, summaryResult.reason?.message || "Der PVGIS-Dienst ist vorübergehend nicht erreichbar.");
       showStatus("PVGIS nicht erreichbar. Die vereinfachte Ersatzrechnung wurde angezeigt.", "error");
+      submitButton.disabled = false;
       return;
     }
     try {
@@ -191,6 +199,7 @@
     } catch (error) {
       renderFallback(v, error.message || "Die PVGIS-Antwort konnte nicht ausgewertet werden.");
       showStatus("PVGIS-Antwort unvollständig. Die vereinfachte Ersatzrechnung wurde angezeigt.", "error");
+      submitButton.disabled = false;
       return;
     }
     if (hourlyResult.status === "fulfilled") {
@@ -202,5 +211,6 @@
     } else {
       $("hourly-caption").textContent = "Stündliche Daten sind derzeit nicht verfügbar. Die Jahres- und Monatsbilanz bleibt sichtbar.";
     }
+    submitButton.disabled = false;
   });
 })();
