@@ -138,11 +138,11 @@
     body.textContent = "";
     soc.forEach((value, index) => {
       const stamp = String(timestamps[index] || "");
-      const time = stamp.includes("T") ? stamp.slice(11, 16) : stamp.slice(-5);
+      const time = stamp.length >= 16 ? stamp.slice(11, 16) : stamp;
       const tr = document.createElement("tr");
       const values = [
         time || String(index).padStart(2, "0") + ":00",
-        fmt(produced[index] || 0, 0) + " Wh",
+        fmt(produced[index] || 0, 0) + " W",
         fmt(consumption[index] || 0, 0) + " Wh",
         fmt(Number(value || 0) / capacityWh * 100) + " %"
       ];
