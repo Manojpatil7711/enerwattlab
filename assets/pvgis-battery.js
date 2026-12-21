@@ -79,6 +79,8 @@
     const keptYear = valueToKwh(annual.energy_used) / years;
     const surplusYear = valueToKwh(annual.energy_surplus) / years;
     const deficitYear = valueToKwh(annual.energy_deficit) / years;
+    const usableCapacity = v.battery * (1 - v.cutoff / 100);
+    const recommendedBattery = Math.min(1.5 * v.pv, 1.5 * v.usage / 1000);
     const directBaseline = Math.min(pvYear * v.direct / 100, v.usage);
     const extraSelfUse = Math.min(Math.max(0, keptYear - directBaseline), Math.max(0, v.usage - directBaseline));
     const annualSavings = extraSelfUse * v.price;
