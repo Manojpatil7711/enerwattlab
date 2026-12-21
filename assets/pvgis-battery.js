@@ -137,13 +137,17 @@
       return x.toFixed(1) + "," + y.toFixed(1);
     }).join(" ");
     $("soc-line").setAttribute("points", points);
-    $("hourly-caption").textContent = "Historischer Referenztag " + v.date + " · Ladezustand relativ zur eingegebenen Batteriekapazität.";
+    $("hourly-caption").textContent = "Historischer Referenztag " + v.date + " (Berliner Ortszeit) · Ladezustand relativ zur eingegebenen Batteriekapazität.";
     $("hourly-source").textContent = "PVGIS · " + soc.length + " Stunden";
     const body = $("hourly-body");
     body.textContent = "";
     soc.forEach((value, index) => {
       const stamp = String(timestamps[index] || "");
-      const time = stamp.length >= 16 ? stamp.slice(11, 16) : stamp;
+      const utcStamp = stamp.length >= 19 ? stamp.slice(0, 19).replace(" ", "T") + "Z" : "";
+      const parsedStamp = utcStamp ? new Date(utcStamp) : null;
+      const time = parsedStamp && !Number.isNaN(parsedStamp.getTime())
+        ? new Intl.DateTimeFormat("de-DE", { timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(parsedStamp)
+        : (stamp.length >= 16 ? stamp.slice(11, 16) : stamp);
       const tr = document.createElement("tr");
       const values = [
         time || String(index).padStart(2, "0") + ":00",

@@ -53,27 +53,26 @@ export async function onRequestGet(context) {
   params.set("battery_cutoff", String(cutoff));
   params.set("consumption", String(Math.round(annualUsage * 1000 / 365.25)));
   params.set("consumption_alignment", "timezone");
-  params.set("timezone", "Europe/Berlin");
-  params.set("photovoltaic_model", "PVGIS");
-  params.set("battery_model", "Simple");
-  params.set("system_efficiency", "0.76");
+  params.set("timezone", "UTC");
   params.set("frequency", "Hourly");
 
   if (mode === "summary") {
     params.set("start_time", "2014-01-01T00:00:00");
-    params.set("end_time", "2025-12-31T23:00:00");
-    params.set("analysis", "Minimal");
-    params.set("statistics", "true");
+    params.set("end_time", "2025-12-31T23:59:59");
   } else {
     const date = query.get("date") || "2025-06-21";
     const parsedDate = new Date(date + "T00:00:00Z");
     if (!/^20(?:1[4-9]|2[0-5])-\d{2}-\d{2}$/.test(date) || Number.isNaN(parsedDate.getTime()) || parsedDate.toISOString().slice(0, 10) !== date) {
       return json({ error: "Choose an hourly reference date between 2014 and 2025." }, 400);
     }
-    params.set("start_time", date + "T00:00:00");
-    params.set("end_time", date + "T23:00:00");
+    const utcNoon = new Date(date + "T12:00:00Z");
+    const berlinHour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Berlin", hour: "2-digit", hourCycle: "h23" }).format(utcNoon));
+    const offsetHours = berlinHour - 12;
+    const startUtc = new Date(Date.parse(date + "T00:00:00Z") - offsetHours * 3600000);
+    const endUtc = new Date(Date.parse(date + "T23:59:59Z") - offsetHours * 3600000);
+    params.set("start_time", startUtc.toISOString().slice(0, 19));
+    params.set("end_time", endUtc.toISOString().slice(0, 19));
     params.set("verbose", "1");
-    params.set("statistics", "false");
   }
 
   const endpoint = mode === "summary" ? "energy/summary/battery" : "power/series/battery";
@@ -104,15 +103,17 @@ export async function onRequestGet(context) {
     const body = await upstream.text();
     if (!upstream.ok) {
       let details = body.slice(0, 600);
+      let requestId = upstream.headers.get("X-Request-ID") || upstream.headers.get("x-request-id") || "";
       try {
         const parsed = JSON.parse(body);
         const detail = parsed.detail || parsed.error || details;
         details = typeof detail === "string" ? detail : JSON.stringify(detail).slice(0, 600);
+        requestId = parsed.request_id || requestId;
       } catch (_) {}
       return json(
-        { error: "The PVGIS service could not complete this calculation.", details, upstreamStatus: upstream.status },
+        { error: "The PVGIS service could not complete this calculation.", details, upstreamStatus: upstream.status, requestId },
         upstream.status === 429 ? 503 : 502,
-        { "Retry-After": upstream.headers.get("Retry-After") || "900" }
+        { "Retry-After": upstream.headers.get("Retry-After") || "900", ...(requestId ? { "X-PVGIS-Request-ID": requestId } : {}) }
       );
     }
 
