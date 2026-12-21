@@ -19,7 +19,7 @@
   }
   function valuesToKwh(model) {
     if (!model || !Array.isArray(model.value)) return [];
-    const unit = String(model.unit || "").toLowerCase();
+    const unit = String(model.unit || model.units || "").toLowerCase();
     const factor = unit.includes("mwh") ? 1000 : unit.includes("kwh") ? 1 : unit.includes("wh") ? 0.001 : 1;
     return model.value.map(value => Number(value || 0) * factor);
   }
