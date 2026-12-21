@@ -11,7 +11,7 @@
   function valueToKwh(model) {
     if (!model) return 0;
     const raw = Array.isArray(model.value) ? model.value.reduce((sum, value) => sum + Number(value || 0), 0) : Number(model.value || 0);
-    const unit = String(model.unit || "").toLowerCase();
+    const unit = String(model.unit || model.units || "").toLowerCase();
     if (unit.includes("mwh")) return raw * 1000;
     if (unit.includes("kwh")) return raw;
     if (unit.includes("wh")) return raw / 1000;
@@ -120,7 +120,7 @@
   function renderHourly(data, v) {
     const root = data.outputs || data;
     const soc = root.state_of_charge_wh || data.state_of_charge_wh || [];
-    const produced = root.produced_wh || data.produced_wh || [];
+    const produced = root.power || data.power || [];
     const consumption = root.consumption_wh || data.consumption_wh || [];
     const timestamps = root.timestamps || data.timestamps || [];
     if (!Array.isArray(soc) || !soc.length) throw new Error("PVGIS hat keine stündlichen Batteriewerte zurückgegeben.");

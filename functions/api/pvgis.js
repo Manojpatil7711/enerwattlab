@@ -21,7 +21,7 @@ function numberParam(params, name, fallback, min, max) {
 }
 
 export async function onRequestGet(context) {
-  const { request, waitUntil } = context;
+  const { request } = context;
   const requestUrl = new URL(request.url);
   const query = requestUrl.searchParams;
   const mode = query.get("mode") || "summary";
@@ -66,7 +66,8 @@ export async function onRequestGet(context) {
     params.set("statistics", "true");
   } else {
     const date = query.get("date") || "2025-06-21";
-    if (!/^20(?:1[4-9]|2[0-5])-\d{2}-\d{2}$/.test(date) || Number.isNaN(Date.parse(date + "T00:00:00Z"))) {
+    const parsedDate = new Date(date + "T00:00:00Z");
+    if (!/^20(?:1[4-9]|2[0-5])-\d{2}-\d{2}$/.test(date) || Number.isNaN(parsedDate.getTime()) || parsedDate.toISOString().slice(0, 10) !== date) {
       return json({ error: "Choose an hourly reference date between 2014 and 2025." }, 400);
     }
     params.set("start_time", date + "T00:00:00");
@@ -104,7 +105,8 @@ export async function onRequestGet(context) {
       let details = body.slice(0, 600);
       try {
         const parsed = JSON.parse(body);
-        details = parsed.detail || parsed.error || details;
+        const detail = parsed.detail || parsed.error || details;
+        details = typeof detail === "string" ? detail : JSON.stringify(detail).slice(0, 600);
       } catch (_) {}
       return json(
         { error: "The PVGIS service could not complete this calculation.", details, upstreamStatus: upstream.status },
@@ -127,7 +129,7 @@ export async function onRequestGet(context) {
     });
     try {
       const cacheWrite = cache.put(cacheKey, response.clone());
-      if (typeof waitUntil === "function") waitUntil(cacheWrite);
+      if (typeof context.waitUntil === "function") context.waitUntil(cacheWrite);
       else await cacheWrite;
     } catch (_) {}
     return response;
