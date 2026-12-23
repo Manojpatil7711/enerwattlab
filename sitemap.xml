@@ -2,264 +2,254 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://enerwattlab.pages.dev/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/power-station-runtime/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/power-station-runtime/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/powerstation-laufzeit/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/power-station-runtime/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/power-station-runtime/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/powerstation-laufzeit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/power-station-runtime/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/powerstation-laufzeit/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/power-station-runtime/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/powerstation-laufzeit/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/power-station-runtime/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/power-station-runtime/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/powerstation-laufzeit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/power-station-runtime/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/solar-charging-time/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-charging-time/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solarpanel-ladezeit/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-charging-time/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-charging-time/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solarpanel-ladezeit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-charging-time/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/solarpanel-ladezeit/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-charging-time/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solarpanel-ladezeit/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-charging-time/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-charging-time/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solarpanel-ladezeit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-charging-time/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/cable-voltage-drop/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/cable-voltage-drop/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/kabelquerschnitt-spannungsabfall/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/cable-voltage-drop/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/cable-voltage-drop/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/kabelquerschnitt-spannungsabfall/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/cable-voltage-drop/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/kabelquerschnitt-spannungsabfall/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/cable-voltage-drop/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/kabelquerschnitt-spannungsabfall/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/cable-voltage-drop/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/cable-voltage-drop/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/kabelquerschnitt-spannungsabfall/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/cable-voltage-drop/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/inverter-battery-sizing/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/inverter-battery-sizing/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/wechselrichter-akku-groesse/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/inverter-battery-sizing/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/inverter-battery-sizing/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/wechselrichter-akku-groesse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/inverter-battery-sizing/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/wechselrichter-akku-groesse/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/inverter-battery-sizing/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/wechselrichter-akku-groesse/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/inverter-battery-sizing/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/inverter-battery-sizing/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/wechselrichter-akku-groesse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/inverter-battery-sizing/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/wh-ah-electricity-cost/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/wh-ah-electricity-cost/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/wh-ah-stromkosten/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/wh-ah-electricity-cost/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/wh-ah-electricity-cost/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/wh-ah-stromkosten/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/wh-ah-electricity-cost/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/wh-ah-stromkosten/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/wh-ah-electricity-cost/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/wh-ah-stromkosten/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/wh-ah-electricity-cost/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/wh-ah-electricity-cost/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/wh-ah-stromkosten/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/wh-ah-electricity-cost/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/balcony-solar-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/balcony-solar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-ertrag-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/balcony-solar-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/balcony-solar-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-ertrag-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/balcony-solar-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-ertrag-rechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/balcony-solar-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-ertrag-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/balcony-solar-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/balcony-solar-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-ertrag-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/balcony-solar-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/ev-charging-cost-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ev-charging-cost-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/elektroauto-ladekosten-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ev-charging-cost-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ev-charging-cost-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/elektroauto-ladekosten-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ev-charging-cost-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/elektroauto-ladekosten-rechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ev-charging-cost-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/elektroauto-ladekosten-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ev-charging-cost-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ev-charging-cost-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/elektroauto-ladekosten-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ev-charging-cost-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/appliance-electricity-cost-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/appliance-electricity-cost-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/geraete-stromkosten-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/appliance-electricity-cost-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/appliance-electricity-cost-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/geraete-stromkosten-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/appliance-electricity-cost-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/geraete-stromkosten-rechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/appliance-electricity-cost-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/geraete-stromkosten-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/appliance-electricity-cost-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/appliance-electricity-cost-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/geraete-stromkosten-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/appliance-electricity-cost-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/ac-btu-room-size-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ac-btu-room-size-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/klimaanlage-btu-raumgroesse-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ac-btu-room-size-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ac-btu-room-size-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/klimaanlage-btu-raumgroesse-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ac-btu-room-size-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/klimaanlage-btu-raumgroesse-rechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ac-btu-room-size-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/klimaanlage-btu-raumgroesse-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ac-btu-room-size-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ac-btu-room-size-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/klimaanlage-btu-raumgroesse-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ac-btu-room-size-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/watts-to-amps-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/watts-to-amps-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/watt-in-ampere-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/watts-to-amps-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/watts-to-amps-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/watt-in-ampere-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/watts-to-amps-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/watt-in-ampere-rechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/watts-to-amps-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/watt-in-ampere-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/watts-to-amps-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/watts-to-amps-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/watt-in-ampere-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/watts-to-amps-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/kva-to-kw-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/kva-to-kw-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/kva-in-kw-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/kva-to-kw-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/kva-to-kw-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/kva-in-kw-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/kva-to-kw-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/kva-in-kw-rechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/kva-to-kw-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/kva-in-kw-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/kva-to-kw-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/kva-to-kw-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/kva-in-kw-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/kva-to-kw-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/awg-to-mm2-wire-gauge-converter/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/awg-to-mm2-wire-gauge-converter/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/awg-in-mm2-kabelquerschnitt-umrechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/awg-to-mm2-wire-gauge-converter/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/awg-to-mm2-wire-gauge-converter/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/awg-in-mm2-kabelquerschnitt-umrechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/awg-to-mm2-wire-gauge-converter/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/awg-in-mm2-kabelquerschnitt-umrechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/awg-to-mm2-wire-gauge-converter/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/awg-in-mm2-kabelquerschnitt-umrechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/awg-to-mm2-wire-gauge-converter/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/awg-to-mm2-wire-gauge-converter/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/awg-in-mm2-kabelquerschnitt-umrechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/awg-to-mm2-wire-gauge-converter/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/about/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/contact/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/privacy/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/terms/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/datenschutz/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/impressum/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/balkonkraftwerk-2026-regeln/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-speicher-rechner/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/ups-runtime-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/usv-laufzeit-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/usv-laufzeit-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/usv-laufzeit-rechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/usv-laufzeit-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/usv-laufzeit-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-speicher-ersparnis-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-speicher-ersparnis-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/solar-speicher-ersparnis-rechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-speicher-ersparnis-rechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-speicher-ersparnis-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-pv-amortisationsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-pv-amortisationsrechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/" />
   </url>
   <url>
     <loc>https://enerwattlab.pages.dev/de/tools/solar-pv-amortisationsrechner/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-pv-amortisationsrechner/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/"/>
-    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-pv-amortisationsrechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/" />
   </url>
-  <url><loc>https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/generator-groesse-kraftstoffkosten-rechner/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/"/><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://enerwattlab.pages.dev/de/tools/generator-groesse-kraftstoffkosten-rechner/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/generator-groesse-kraftstoffkosten-rechner/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/"/><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/haushaltsstromverbrauch-stromkosten-rechner/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/"/><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://enerwattlab.pages.dev/de/tools/haushaltsstromverbrauch-stromkosten-rechner/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/haushaltsstromverbrauch-stromkosten-rechner/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/"/><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/stromtarif-vergleich-rechner/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/"/><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://enerwattlab.pages.dev/de/tools/stromtarif-vergleich-rechner/</loc><xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/"/><xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/stromtarif-vergleich-rechner/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/"/><lastmod>2026-12-23</lastmod></url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/generator-groesse-kraftstoffkosten-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/" />
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/de/tools/generator-groesse-kraftstoffkosten-rechner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/generator-groesse-kraftstoffkosten-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/generator-sizing-fuel-cost-calculator/" />
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/haushaltsstromverbrauch-stromkosten-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/" />
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/de/tools/haushaltsstromverbrauch-stromkosten-rechner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/haushaltsstromverbrauch-stromkosten-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/home-energy-usage-bill-optimizer/" />
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/stromtarif-vergleich-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/" />
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/de/tools/stromtarif-vergleich-rechner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/stromtarif-vergleich-rechner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/electricity-tariff-comparison-calculator/" />
+  </url>
 </urlset>
