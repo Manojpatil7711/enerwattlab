@@ -214,4 +214,46 @@
     <loc>https://enerwattlab.pages.dev/de/tools/balkonkraftwerk-speicher-rechner/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/tools/ups-runtime-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/usv-laufzeit-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/de/tools/usv-laufzeit-rechner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/usv-laufzeit-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/ups-runtime-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-speicher-ersparnis-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/de/tools/solar-speicher-ersparnis-rechner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-speicher-ersparnis-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-battery-savings-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-pv-amortisationsrechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://enerwattlab.pages.dev/de/tools/solar-pv-amortisationsrechner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://enerwattlab.pages.dev/de/tools/solar-pv-amortisationsrechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://enerwattlab.pages.dev/tools/solar-pv-roi-calculator/"/>
+    <lastmod>2026-12-23</lastmod>
+  </url>
 </urlset>
