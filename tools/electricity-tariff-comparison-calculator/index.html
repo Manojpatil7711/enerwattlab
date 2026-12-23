@@ -10,7 +10,20 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Electricity Tariff Comparison Calculator | EnerWattLab"><meta property="og:description" content="Compare three electricity plans by time-of-use rates, fixed charges and monthly savings.">
 <meta name="theme-color" content="#081426"><link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/app.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Electricity Tariff Comparison Calculator","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-</head><body><header class="site-header"><a class="brand" href="/"><img class="brand-mark-img" src="/assets/enerwattlab-mark.svg" alt="EnerWattLab" width="42" height="42"><span class="brand-name">EnerWatt<span class="accent">Lab</span><small>SMART ENERGY. CLEAR ANSWERS.</small></span></a><nav><a href="/">Home</a><a href="https://enerwattlab.pages.dev/de/tools/stromtarif-vergleich-rechner/">Deutsch ↗</a><button id="theme-toggle" class="icon-btn" type="button" aria-label="Change theme">◐</button></nav></header>
+<style>
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.form-grid label,.tariff-card label{display:block;color:var(--muted);font-size:13px;margin:10px 0}
+.form-grid input,.tariff-card input{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:11px;border:1px solid var(--line);border-radius:8px;background:#081426;color:var(--text);font:inherit}
+.tariff-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.tariff-card{min-width:0;border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--panel2)}
+.tariff-card h3{margin-top:0}
+.result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.result-grid .result{margin-top:0}
+.result-highlight{padding:14px;border:1px solid var(--line);border-radius:10px;font-weight:700}
+.calc-panel h2{margin-top:24px}.calc-panel h2:first-child{margin-top:0}
+.light .form-grid input,.light .tariff-card input{background:#fff;color:#102239}
+@media(max-width:760px){.tariff-grid{grid-template-columns:1fr}.form-grid,.result-grid{grid-template-columns:1fr}.calc-panel{padding:16px}}
+</style></head><body><header class="site-header"><a class="brand" href="/"><img class="brand-mark-img" src="/assets/enerwattlab-mark.svg" alt="EnerWattLab" width="42" height="42"><span class="brand-name">EnerWatt<span class="accent">Lab</span><small>SMART ENERGY. CLEAR ANSWERS.</small></span></a><nav><a href="/">Home</a><a href="https://enerwattlab.pages.dev/de/tools/stromtarif-vergleich-rechner/">Deutsch ↗</a><button id="theme-toggle" class="icon-btn" type="button" aria-label="Change theme">◐</button></nav></header>
 <main class="page-wrap"><div class="eyebrow">ELECTRICITY · TARIFF COMPARISON</div>
 <h1>Compare electricity tariffs and estimate your bill savings</h1>
 <p>Compare up to three electricity plans using your monthly peak, shoulder and off-peak energy use. Include fixed charges and surcharges to see which plan may cost less.</p>
